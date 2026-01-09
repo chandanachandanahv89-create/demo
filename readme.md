@@ -1,2 +1,2 @@
-welcome to the reposit
+welcome to the repositors
 
